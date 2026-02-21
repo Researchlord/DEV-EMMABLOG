@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vanilla JS Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>DevEmma Blog</h1>
+    <div class="header-controls">
+      <input type="text" id="search" placeholder="Search posts...">
+      <button id="toggle-dark">Dark Mode</button>
+      <button id="new-post-btn">New Post</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home-content">
+      <h2>Welcome to My Blog</h2>
+      <p>Here you'll find my latest thoughts, tutorials, and projects. Feel free to explore, search posts, or create your own!</p>
+    </section>
+
+    <section id="posts-section">
+      <h2>Blog Posts</h2>
+      <div id="posts"></div>
+    </section>
+  </main>
+
+  <!-- New Post Modal -->
+  <div id="modal" class="hidden">
+    <div class="modal-content">
+      <h2>Create New Post</h2>
+      <input type="text" id="post-title" placeholder="Title">
+      <input type="text" id="post-category" placeholder="Category (optional)">
+      <textarea id="post-content" placeholder="Content"></textarea>
+      <button id="save-post">Save Post</button>
+      <button id="close-modal">Cancel</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
